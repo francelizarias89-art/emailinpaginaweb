@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<meta name="description" content="Emalin Cakes | Repostería artesanal para tus momentos especiales.">
+
+<title>Emailin Cakes | Repostería Artesanal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+
+<div id="progress"></div>
+
+
+<div class="intro" id="intro">
+    <span class="sparkle s1">✦</span>
+    <span class="sparkle s2">✧</span>
+    <span class="sparkle s3">✦</span>
+    <span class="sparkle s4">✧</span>
+
+    <div class="intro-content">
+        <div class="intro-crown">✧ ♕ ✧</div>
+
+        
+        <div class="intro-logo-circle">
+            <img src="foto2.jpeg" alt="Logo de Emalin Cakes">
+        </div>
+
+        <h1 class="intro-logo">Emalin <span>Cakes</span></h1>
+        <div class="intro-line"></div>
+        <p class="intro-subtitle">Un dulce detalle para cada ocasión</p>
+        <button class="intro-button" onclick="enterSite()">
+            Descubrir nuestra tienda ✨
+        </button>
+    </div>
+</div>
+
+<header>
+<nav class="navbar container">
+    <a href="foto2.jpeg" class="logo">Emailin <span>Cakes.</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+
+
+<section class="hero" id="inicio">
+<div class="container hero-grid">
+    <div class="hero-copy reveal">
+        <span class="eyebrow">BIENVENIDOS A EMALIN CAKES</span>
+        <h1>Momentos especiales merecen <em>dulces detalles.</em></h1>
+        <p>Endulzamos tus celebraciones con deliciosas creaciones, preparadas con dedicación, creatividad y mucho amor. Descubre todo lo que tenemos para ti.</p>
+
+        <div class="hero-actions">
+            <a href="#catalogo" class="btn">Ver catálogo ♡</a>
+            <a href="#nosotros" class="btn btn-outline">Conócenos</a>
+        </div>
+    </div>
+
+    <div class="hero-image reveal">
+        <img src="foto5.jpeg">
+        <div class="hero-label">♡ Hecho con amor</div>
+    </div>
+</div>
+</section>
+
+
+<section id="categorias">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>EXPLORA NUESTRO MUNDO</span>
+        <h2>¿Qué se te antoja hoy?</h2>
+        <p>Encuentra ese postre especial para compartir o regalar.</p>
+    </div>
+
+    <div class="categories-grid">
+        <div class="category-card reveal" onclick="selectCategory('pasteles')">
+            <div class="category-icon">🎂</div>
+            <h3>Pasteles</h3>
+        </div>
+        <div class="category-card reveal" onclick="selectCategory('cupcakes')">
+            <div class="category-icon">🧁</div>
+            <h3>Cupcakes</h3>
+        </div>
+        <div class="category-card reveal" onclick="selectCategory('gelatinas')">
+            <div class="category-icon">🍮</div>
+            <h3>Gelatinas</h3>
+        </div>
+        <div class="category-card reveal" onclick="selectCategory('postres')">
+            <div class="category-icon">🍰</div>
+            <h3>Otros postres</h3>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<section class="catalog" id="catalogo">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>NUESTROS PRODUCTOS</span>
+        <h2>Catálogo de delicias</h2>
+        <p>Explora nuestras creaciones y encuentra tu favorita.</p>
+    </div>
+
+    <div class="catalog-tools">
+        <input type="search" id="searchProduct" class="search-box" placeholder="🔍 Buscar un producto...">
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-category="todos">Todos</button>
+        <button class="filter-btn" data-category="pasteles">Pasteles</button>
+        <button class="filter-btn" data-category="cupcakes">Cupcakes</button>
+        <button class="filter-btn" data-category="gelatinas">Gelatinas</button>
+        <button class="filter-btn" data-category="postres">Postres</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+        <article class="product-card" data-category="pasteles" data-name="pastel de cumpleaños">
+            <div class="product-image">
+                <img src="foto6.jpeg" alt="Pastel de cumpleaños" class="zoom-image">
+                <span class="product-tag">Especial</span>
+            </div>
+            <div class="product-info">
+                <h3>Pastel de cumpleaños</h3>
+                <p>Un detalle delicioso para celebrar.</p>
+                <span class="price">Consultar precio</span>
+                <div class="product-actions">
+                    <button class="detail-btn" onclick="showProduct(this)">Ver detalles</button>
+                    <button class="order-btn" onclick="orderProduct('Pastel de cumpleaños')">Pedir ahora</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="cupcakes" data-name="cupcakes decorados">
+            <div class="product-image">
+                <img src="foto7.jpeg" alt="Cupcakes decorados" class="zoom-image">
+                <span class="product-tag">Favorito</span>
+            </div>
+            <div class="product-info">
+                <h3>Cupcakes decorados</h3>
+                <p>Pequeños bocados llenos de sabor.</p>
+                <span class="price">Consultar precio</span>
+                <div class="product-actions">
+                    <button class="detail-btn" onclick="showProduct(this)">Ver detalles</button>
+                    <button class="order-btn" onclick="orderProduct('Cupcakes decorados')">Pedir ahora</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="gelatinas" data-name="gelatina especial">
+            <div class="product-image">
+                <img src="foto8.jpeg" alt="Gelatina especial" class="zoom-image">
+            </div>
+            <div class="product-info">
+                <h3>Gelatina especial</h3>
+                <p>Color, frescura y mucho sabor.</p>
+                <span class="price">Consultar precio</span>
+                <div class="product-actions">
+                    <button class="detail-btn" onclick="showProduct(this)">Ver detalles</button>
+                    <button class="order-btn" onclick="orderProduct('Gelatina especial')">Pedir ahora</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="postres" data-name="cheesecake">
+            <div class="product-image">
+                <img src="foto9.jpeg" alt="Cheesecake" class="zoom-image">
+            </div>
+            <div class="product-info">
+                <h3>Cheesecake</h3>
+                <p>Una combinación irresistible.</p>
+                <span class="price">Consultar precio</span>
+                <div class="product-actions">
+                    <button class="detail-btn" onclick="showProduct(this)">Ver detalles</button>
+                    <button class="order-btn" onclick="orderProduct('Cheesecake')">Pedir ahora</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="postres" data-name="flan casero">
+            <div class="product-image">
+                <img src="foto10.jpeg" alt="Flan casero" class="zoom-image">
+            </div>
+            <div class="product-info">
+                <h3>Flan casero</h3>
+                <p>Un clásico para disfrutar.</p>
+                <span class="price">Consultar precio</span>
+                <div class="product-actions">
+                    <button class="detail-btn" onclick="showProduct(this)">Ver detalles</button>
+                    <button class="order-btn" onclick="orderProduct('Flan casero')">Pedir ahora</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="pasteles" data-name="pastel especial">
+            <div class="product-image">
+                <img src="foto11.jpeg" alt="Pastel especial" class="zoom-image">
+                <span class="product-tag">Delicioso</span>
+            </div>
+            <div class="product-info">
+                <h3>Pastel especial</h3>
+                <p>Diseñado para tus momentos favoritos.</p>
+                <span class="price">Consultar precio</span>
+                <div class="product-actions">
+                    <button class="detail-btn" onclick="showProduct(this)">Ver detalles</button>
+                    <button class="order-btn" onclick="orderProduct('Pastel especial')">Pedir ahora</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="empty-results" id="emptyResults">
+        No encontramos productos con esa búsqueda. Intenta con otro nombre. ♡
+    </div>
+</div>
+</section>
+
+
+<section id="nosotros">
+<div class="container about-grid">
+    <div class="about-image reveal">
+        <img src="foto36.jpeg" alt="Repostería artesanal">
+    </div>
+
+    <div class="about-content reveal">
+        <span class="eyebrow">NUESTRA HISTORIA</span>
+        <h2>Un poquito de dulzura en cada creación.</h2>
+        <p>En Emalin Cakes creemos que cada celebración merece un detalle especial. Por eso, nos dedicamos a crear deliciosos productos de repostería con dedicación, creatividad y amor por cada detalle.</p>
+        <p>Queremos formar parte de tus cumpleaños, reuniones, celebraciones y momentos especiales e inolvidables.</p>
+        <a href="#contacto" class="btn">Conoce nuestros productos</a>
+    </div>
+</div>
+</section>
+
+
+<section class="identity">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>LO QUE NOS REPRESENTA</span>
+        <h2>Nuestra esencia</h2>
+    </div>
+
+    <div class="identity-grid">
+        <div class="identity-card reveal">
+            <div class="icon">♡</div>
+            <h3>Misión</h3>
+            <p>Ofrecer productos de repostería deliciosos y de calidad, elaborados con dedicación para endulzar momentos especiales.</p>
+        </div>
+        <div class="identity-card reveal">
+            <div class="icon">✧</div>
+            <h3>Visión</h3>
+            <p>Ser una marca reconocida por su creatividad, sabor y compromiso con cada cliente.</p>
+        </div>
+        <div class="identity-card reveal">
+            <div class="icon">🌸</div>
+            <h3>Valores</h3>
+            <p>Amor, responsabilidad, creatividad, calidad y dedicación en cada producto.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<section id="servicios">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>EXPERIENCIAS DULCES</span>
+        <h2>¿Qué ofrecemos?</h2>
+        <p>Queremos acompañarte en cada ocasión especial.</p>
+    </div>
+
+    <div class="offer-grid">
+        <div class="offer-card reveal">
+            <div class="icon">🎂</div>
+            <h3>Pasteles personalizados</h3>
+            <p>Creaciones para cumpleaños y celebraciones especiales.</p>
+        </div>
+        <div class="offer-card reveal">
+            <div class="icon">🧁</div>
+            <h3>Postres variados</h3>
+            <p>Una variedad de opciones dulces para disfrutar.</p>
+        </div>
+        <div class="offer-card reveal">
+            <div class="icon">🎁</div>
+            <h3>Pedidos especiales</h3>
+            <p>Cuéntanos tu idea y conversemos sobre tu pedido.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<section class="gallery" id="galeria">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>UN VISTAZO A NUESTRO TRABAJO</span>
+        <h2>Nuestra galería</h2>
+        <p>Pequeños detalles que hacen grandes momentos.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-item reveal"><img src="foto12.jpeg" alt="Pastel decorado" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto13.jpeg" alt="Cupcakes" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto14.jpeg" alt="Cheesecake" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto15.jpeg" alt="Pastel artesanal" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto16.jpeg" alt="Postre dulce" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto17.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto21.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto22.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto23.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto24.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto25.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto26.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto27.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto28.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto29.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto30.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto31.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto32.jpeg" alt="Postre especial" class="zoom-image"></div>
+<div class="gallery-item reveal"><img src="foto33.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto34.jpeg" alt="Postre especial" class="zoom-image"></div>
+        <div class="gallery-item reveal"><img src="foto35.jpeg" alt="Postre especial" class="zoom-image"></div>
+
+    </div>
+</div>
+</section>
+
+
+<section class="promo">
+<div class="container reveal">
+    <h2>¡Endulza tus momentos especiales!</h2>
+    <p>¿Tienes una celebración o simplemente quieres darte un gusto? Estamos aquí para ayudarte a elegir algo delicioso.</p>
+    <a href="#" class="btn" onclick="orderGeneral(event)">Realizar un pedido ♡</a>
+</div>
+</section>
+
+
+<section id="opiniones">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>EL CARIÑO DE NUESTROS CLIENTES</span>
+        <h2>Lo que nos inspira</h2>
+    </div>
+
+    <div class="testimonials-grid">
+        <div class="testimonial-box reveal">
+            <div class="stars">★★★★★</div>
+            <p>¡Cada detalle cuenta! Nos encanta que nuestros productos puedan formar parte de momentos especiales.</p>
+            <h4>Emailin Cakes ♡</h4>
+        </div>
+        <div class="testimonial-box reveal">
+            <div class="stars">★★★★★</div>
+            <p>Preparamos cada pedido con dedicación y cuidando cada detalle para ofrecer una experiencia dulce.</p>
+            <h4>Emailin Cakes ♡</h4>
+        </div>
+        <div class="testimonial-box reveal">
+            <div class="stars">★★★★★</div>
+            <p>Gracias por apoyar nuestro emprendimiento y permitirnos estar presentes en sus celebraciones.</p>
+            <h4>Emailin Cakes ♡</h4>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<section class="contact" id="contacto">
+<div class="container">
+    <div class="section-heading reveal">
+        <span>ESTAMOS PARA ATENDERTE</span>
+        <h2>Hablemos de algo dulce</h2>
+        <p>Escríbenos para consultar productos, precios y pedidos.</p>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-card reveal">
+            <h3>Información de contacto</h3>
+
+            <div class="contact-item">
+                <strong>📱 WhatsApp</strong><br>
+                Escríbenos directamente para tus pedidos.
+            </div>
+            <div class="contact-item">
+                <strong>📸 Instagram</strong><br>
+                Descubre nuestras publicaciones y novedades.
+            </div>
+            <div class="contact-item">
+                <strong>🎵 TikTok</strong><br>
+                Conoce más de nuestras creaciones.
+            </div>
+            <div class="contact-item">
+                <strong>📍 Ubicación</strong><br>
+                Barrio Nuevo, San Cristóbal, República Dominicana.
+            </div>
+
+            <a href="#" class="btn" onclick="orderGeneral(event)">Contactar por WhatsApp</a>
+        </div>
+
+        <div class="contact-card reveal">
+            <h3>Envíanos un mensaje</h3>
+            <form class="contact-form" id="contactForm">
+                <input type="text" id="clientName" placeholder="Tu nombre" required>
+                <input type="tel" id="clientPhone" placeholder="Tu teléfono">
+                <input type="text" id="clientSubject" placeholder="¿Qué producto te interesa?" required>
+                <textarea id="clientMessage" placeholder="Cuéntanos qué necesitas..." required></textarea>
+                <button type="submit" class="btn">Enviar mensaje ♡</button>
+                <p class="contact-note">Tu mensaje se abrirá en WhatsApp para que puedas enviarlo.</p>
+            </form>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<section class="social">
+<div class="container reveal">
+    <div class="section-heading">
+        <span>SÍGUENOS Y DESCUBRE MÁS</span>
+        <h2>Conecta con Emalin Cakes</h2>
+        <p>Forma parte de nuestra comunidad y conoce nuestras novedades.</p>
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.instagram.com/emailincakes?hvrq=b3NieWhmYjkyaDI4&utm_source=qr" target="_blank" rel="noopener">📸 Instagram</a>
+        <a href="https://www.tiktok.com/@emailincakes?_r=1&_t=ZP-9C7UwlYyrUd" target="_blank" rel="noopener">🎵 TikTok</a>
+        <a href="8498066279" onclick="orderGeneral(event)">💬 WhatsApp</a>
+    </div>
+</div>
+</section>
+
+</main>
+
+
+<footer>
+<div class="container">
+    <div class="footer-grid">
+        <div>
+            <h3>Emailin Cakes ♡</h3>
+            <p>Repostería artesanal creada para endulzar tus momentos más especiales.</p>
+        </div>
+        <div>
+            <h3>Explorar</h3>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#galeria">Galería</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contáctanos</h3>
+            <ul>
+                <li><a href="#" onclick="orderGeneral(event)">WhatsApp</a></li>
+                <li><a href="#">Contacto</a></li>
+                <li><a href="#">Pedidos especiales</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © <span id="year"></span> Emalin Cakes. Todos los derechos reservados.
+        <br>Hecho con amor ♡
+    </div>
+</div>
+</footer>
+
+<a href="#" class="whatsapp" onclick="orderGeneral(event)" aria-label="WhatsApp">✆</a>
+<button class="back-top" id="backTop">↑</button>
+
+
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">×</button>
+    <img src="" alt="foto.jpeg" id="lightboxImage">
+</div>
+
+
+<div class="modal" id="productModal">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose">×</button>
+        <img src="" alt="" id="modalImage">
+        <div class="modal-info">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <a href="foto36.jpeg" class="btn" id="modalOrder">Pedir por WhatsApp</a>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
